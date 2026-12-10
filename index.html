@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clínica Doctor Nin · Salud sexual masculina en Santiago</title>
 <meta name="description" content="Clínica Doctor Nin: disfunción eréctil, eyaculación precoz, enfermedad de Peyronie, próstata y pellets hormonales. Atención confidencial en Providencia, Santiago.">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:image" content="img/dr-miguel-nin.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,9 +17,9 @@
   --line:#dfe5ea;
   --paper:#ffffff;
   --mist:#f4f6f5;       /* fondo alterno */
-  --deep:#0f2a3d;       /* bandas oscuras */
-  --accent:#1f7a6d;     /* verde clínico */
-  --accent-2:#e7f2ef;
+  --deep:#0b1f3a;       /* bandas oscuras */
+  --accent:#004aad;     /* azul de la marca */
+  --accent-2:#eaf1fb;
   --warm:#c98b4f;       /* detalle cálido */
   --radius:10px;
   --max:1160px;
@@ -38,7 +40,7 @@ h3{font-size:1.3rem}
 section{padding:96px 0}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
 .btn-primary{background:var(--accent);color:#fff}
-.btn-primary:hover{background:#17655a}
+.btn-primary:hover{background:#003a8a}
 .btn-ghost{border:1.5px solid var(--line);color:var(--ink)}
 .btn-ghost:hover{border-color:var(--ink)}
 .btn-light{background:#fff;color:var(--deep)}
@@ -63,7 +65,7 @@ nav .btn{color:#fff;padding:10px 18px}
 
 /* hero */
 .hero{padding:88px 0 96px;background:linear-gradient(180deg,var(--mist),#fff)}
-.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
 .hero h1{font-size:clamp(2.4rem,5vw,3.9rem);margin-bottom:22px}
 .hero h1 em{font-style:italic;color:var(--accent)}
 .hero .actions{display:flex;gap:12px;margin:34px 0 26px;flex-wrap:wrap}
@@ -73,7 +75,7 @@ nav .btn{color:#fff;padding:10px 18px}
 .hero-card::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
 .hero-card h3{color:#fff;margin-bottom:18px}
 .hero-card dl{display:grid;gap:16px}
-.hero-card dt{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#8fb3ad}
+.hero-card dt{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#9dbcea}
 .hero-card dd{font-size:1.02rem}
 .hero-card dd a{color:#fff}
 .hero-card .btn{margin-top:26px;width:100%;justify-content:center}
@@ -105,7 +107,7 @@ nav .btn{color:#fff;padding:10px 18px}
 
 /* médico */
 .doctor .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
-.portrait{aspect-ratio:4/5;border-radius:18px;background:linear-gradient(160deg,var(--deep),#1d4a5e);display:grid;place-items:center;color:rgba(255,255,255,.85);font-family:var(--serif);font-size:5rem;position:relative}
+.portrait{aspect-ratio:4/5;border-radius:18px;background:var(--deep);display:grid;place-items:center;color:rgba(255,255,255,.85);font-family:var(--serif);font-size:5rem;position:relative}
 .portrait small{position:absolute;bottom:20px;left:20px;right:20px;font-family:var(--sans);font-size:.8rem;color:rgba(255,255,255,.6)}
 .doctor ul{list-style:none;margin-top:28px;display:grid;gap:14px}
 .doctor li{padding-left:28px;position:relative;color:var(--ink-2)}
@@ -114,7 +116,7 @@ nav .btn{color:#fff;padding:10px 18px}
 /* señales + proceso */
 .signals{background:var(--deep);color:#dbe5ec}
 .signals h2,.signals h3{color:#fff}
-.signals .eyebrow{color:#8fd0c4}
+.signals .eyebrow{color:#9dbcea}
 .signals .lead{color:#b5c5d1}
 .signals .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}
 .signals ol{list-style:none;counter-reset:s;display:grid;gap:18px}
@@ -169,7 +171,7 @@ footer .logo-text small{color:#8ea3b3}
 footer .logo-mark{background:#fff;color:var(--deep)}
 .legal{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.85rem}
 
-.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#1f7a6d;color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(15,30,46,.25)}
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;background:#004aad;color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(15,30,46,.25)}
 
 @media (max-width:960px){
   section{padding:72px 0}
@@ -194,6 +196,21 @@ footer .logo-mark{background:#fff;color:var(--deep)}
   .list li span{text-align:left}
   footer .cols{grid-template-columns:1fr}
 }
+
+.logo img{height:58px;width:auto}
+footer .logo img{height:58px}
+.hero-media{position:relative;padding-bottom:120px}
+.hero-photo{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:72% center;border-radius:18px}
+.hero-media .hero-card{position:absolute;left:-40px;right:40px;bottom:0;padding:28px 30px}
+.hero-media .hero-card h3{margin-bottom:14px}
+.hero-media .hero-card dl{grid-template-columns:1fr 1fr;gap:12px 20px}
+.hero-media .hero-card dl div:first-child{grid-column:1/-1}
+.hero-media .hero-card .btn{margin-top:18px}
+.imaging-photo{margin-top:32px;border-radius:14px;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%}
+.portrait{overflow:hidden;aspect-ratio:1/1;font-size:0}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 70%}
+@media (max-width:960px){.hero-media{padding-bottom:0}.hero-media .hero-card{position:relative;left:auto;right:auto;margin:-60px 16px 0}}
+@media (max-width:600px){.logo img{height:42px}.hero-media .hero-card dl{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -207,9 +224,8 @@ footer .logo-mark{background:#fff;color:var(--deep)}
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#inicio" aria-label="Clínica Doctor Nin, inicio">
-      <span class="logo-mark">N</span>
-      <span class="logo-text">Clínica Doctor Nin<small>Mi Sexualidad</small></span>
+    <a class="logo" href="#inicio">
+      <img src="img/logo.png" alt="Clínica Dr. Miguel Nin · Salud y Sexualidad Masculina" width="579" height="175">
     </a>
     <nav aria-label="Principal">
       <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menú</button>
@@ -243,7 +259,9 @@ footer .logo-mark{background:#fff;color:var(--deep)}
         <span>Seguro de salud propio</span>
       </div>
     </div>
-    <aside class="hero-card" aria-label="Datos de contacto">
+    <div class="hero-media">
+    <img class="hero-photo" src="img/consulta-pareja.jpg" alt="Pareja conversando en la sala de espera de la clínica" width="1200" height="655">
+    <aside class="hero-card" aria-label="Tu primera evaluación">
       <h3>Tu primera evaluación</h3>
       <dl>
         <div><dt>Duración</dt><dd>60 a 90 minutos, con entrevista y exámenes</dd></div>
@@ -252,6 +270,7 @@ footer .logo-mark{background:#fff;color:var(--deep)}
       </dl>
       <a class="btn btn-light" href="#agenda">Solicitar hora</a>
     </aside>
+    </div>
   </div>
 </section>
 
@@ -320,6 +339,7 @@ footer .logo-mark{background:#fff;color:var(--deep)}
       <p class="eyebrow">Centro de imágenes</p>
       <h2>Diagnóstico preciso, en el mismo lugar</h2>
       <p class="lead" style="margin-top:18px">Realizamos los exámenes de imagen en la clínica, para que el diagnóstico y el tratamiento avancen sin traslados.</p>
+      <img class="imaging-photo" src="img/diagnostico.jpg" alt="Médico explicando la anatomía masculina a un paciente" width="600" height="500" loading="lazy">
     </div>
     <ul class="list">
       <li><b>Ecodoppler peniano</b><span>Flujo sanguíneo y función eréctil</span></li>
@@ -332,7 +352,7 @@ footer .logo-mark{background:#fff;color:var(--deep)}
 
 <section class="doctor" id="doctor">
   <div class="wrap">
-    <div class="portrait" role="img" aria-label="Espacio para la foto del Dr. Miguel Nin">MN<small>Foto del Dr. Nin</small></div>
+    <figure class="portrait"><img src="img/dr-miguel-nin.jpg" alt="Dr. Miguel Nin en su consulta" width="900" height="900" loading="lazy"></figure>
     <div>
       <p class="eyebrow">Nuestro especialista</p>
       <h2>Dr. Miguel Nin</h2>
@@ -473,7 +493,7 @@ footer .logo-mark{background:#fff;color:var(--deep)}
   <div class="wrap">
     <div class="cols">
       <div>
-        <a class="logo" href="#inicio"><span class="logo-mark">N</span><span class="logo-text">Clínica Doctor Nin<small>Mi Sexualidad</small></span></a>
+        <a class="logo" href="#inicio"><img src="img/logo-blanco.png" alt="Clínica Dr. Miguel Nin" width="579" height="175"></a>
         <p style="margin-top:18px;max-width:34ch">Salud y sexualidad masculina integral, con atención confidencial en Providencia.</p>
       </div>
       <div>
